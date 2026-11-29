@@ -53,6 +53,19 @@
 
 ---
 
+## 📸 لقطات شاشة من التطبيق (Screenshots)
+
+### 🏠 الواجهة الرئيسية وإدارة القائمة البيضاء
+![الواجهة الرئيسية لتطبيق منظم الاتصال](screenshots/Axe-Home.png)
+
+### 🔍 نافذة اكتشاف البرامج المثبتة على الجهاز
+![اكتشاف البرامج المثبتة على الجهاز](screenshots/Axe-add.png)
+
+### 📋 نافذة سجل العمليات والاختبارات الحية
+![سجل العمليات والاختبارات](screenshots/Axe-logs.png)
+
+---
+
 ## 👨‍💻 المطور ومعلومات الدعم (Support & Contact)
 - **Developed by:** Musab Al Najri
 - **Email:** musabdeveloperwork@gmail.com
